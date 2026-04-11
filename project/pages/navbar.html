@@ -1,0 +1,19 @@
+<link rel="stylesheet" href="../css/main.css" />
+<header class="site-header">
+  <div class="header-inner container">
+    <div class="brand"><a href="index.html">NILKANTH HOLIDAYS</a></div>
+    <button type="button" id="mobileToggle" class="mobile-toggle" aria-label="Menu">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="packages.html">Packages</a>
+      <a href="index.html#whyus">Why Us</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="https://wa.me/916353853297" class="whats" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
+    </nav>
+  </div>
+</header>
+<script>
+  document.getElementById("mobileToggle")?.addEventListener("click", function () {
+    document.getElementById("mainNav")?.classList.toggle("is-open");
+  });
+</script>

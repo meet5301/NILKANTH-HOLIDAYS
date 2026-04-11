@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Domestic Destinations - Nilkanth Holidays</title>
+  <link rel="stylesheet" href="../css/main.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+</head>
+<body>
+
+  <!-- Hero with Navbar -->
+  <section class="hero nh-hero-standard">
+    <div data-nh-header></div>
+
+    <!-- Slideshow -->
+    <div class="site-hero-stage">
+     <div id="slideshow">
+      <img src="../assets/images/dubai.jpg" class="slide active" />
+      <img src="../assets/images/sii.jpg" class="slide" />
+      <img src="../assets/images/nepal.jpg" class="slide" />
+      <img src="../assets/images/h1.jpg" class="slide" />
+      <img src="../assets/images/simla.jpg" class="slide" />
+      <img src="../assets/images/Kerala.jpg" class="slide" />
+
+    </div>
+    </div>
+
+    <!-- Hero Text -->
+    <div class="hero-text">
+      <h1>Choose Your Destination <span id="changingText">Dubai</span></h1>
+    </div>
+  </section>
+  
+
+  <!-- Product Grid -->
+  <section class="product-grid" id="productGrid"></section>
+
+  <script>
+    // Slideshow
+    const slides=document.querySelectorAll(".slide");
+    let currentSlide=0;
+    setInterval(()=> {
+      slides[currentSlide].classList.remove("active");
+      currentSlide=(currentSlide+1)%slides.length;
+      slides[currentSlide].classList.add("active");
+    },5000);
+
+    // Changing text
+    const places = ["Dubai","Singapore", "Nepal", "Bali", "Shimla", "Kerala"];
+    let i=0;
+    setInterval(()=> {
+      document.getElementById("changingText").textContent=places[i];
+      i=(i+1)%places.length;
+    },5000);
+
+    // ✅ Hardcoded Data (आप यहाँ details add कर सकते हो)
+ const destinations = [
+  {
+    title: "🏖️ Goa Beach",
+    description: "Goa is famous for its stunning beaches, vibrant nightlife, and exciting parties.\nEnjoy water sports, beach shacks, and cultural experiences along the coast.",
+    img: "../assets/images/goa.jpg"
+  },
+  {
+    title: "🏰 Rajasthan",
+    description: "Rajasthan is renowned for its royal history, magnificent forts, and palaces.\nExplore cities like Jaipur, Jodhpur, and Udaipur, and enjoy desert safaris, traditional music, and handicrafts.",
+    img: "https://images.unsplash.com/photo-1603262110263-fb0112e7cc33?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    title: "🌿 Kerala",
+    description: "Kerala, known as 'God’s Own Country', is famous for its lush greenery, serene backwaters, and houseboats.\nExperience spice plantations, ayurvedic treatments, and picturesque landscapes.",
+    img: "../assets/images/Kerala.jpg"
+  },
+  {
+    title: "⛰️ Himachal Pradesh",
+    description: "Himachal Pradesh is known for beautiful hill stations like Manali, Shimla, and Dharamshala.\nPerfect for trekking, paragliding, skiing, and exploring snow-capped mountains.",
+    img: "../assets/images/simla.jpg"
+  },
+  {
+    title: "🏔️ Kashmir",
+    description: "Kashmir, the 'Paradise on Earth', offers breathtaking valleys, Dal Lake, skiing at Gulmarg, and charming houseboats.\nEnjoy shikara rides, Mughal gardens, and traditional Kashmiri cuisine.",
+    img: "../assets/images/kl.jpg"
+  },
+  
+  {
+    title: "🏝️ Andaman Islands",
+    description: "The Andaman Islands feature pristine beaches, crystal-clear waters, and vibrant marine life.\nIdeal for scuba diving, snorkeling, island hopping, and relaxing on white sandy beaches.",
+    img: "../assets/images/mal.jpg"
+  },
+  {
+    title: "🚵‍♂️ Leh Ladakh",
+    description: "Leh Ladakh is a high-altitude desert renowned for Pangong Lake, ancient monasteries, and thrilling adventure biking routes.\nPerfect for trekking, river rafting, and experiencing Tibetan culture.",
+    img: "../assets/images/ld.jpg"
+  },
+  
+  // Additional destinations as per your list
+  { title: "🏔️ Uttarakhand", description: "Known for its spiritual sites, hill stations, and adventure sports.\nVisit Rishikesh, Haridwar, and Nainital for a perfect mix of culture and nature.", img: "../assets/images/uttarakhand.jpg" },
+  { title: "🕌 Uttar Pradesh", description: "Home to iconic landmarks like the Taj Mahal in Agra and the holy city of Varanasi.\nExplore historical monuments, ghats, and vibrant local culture.", img: "../assets/images/up.jpg" },
+  { title: "🌳 Meghalaya", description: "Meghalaya is famous for living root bridges, waterfalls, and lush landscapes.\nVisit Shillong, Cherrapunji, and Mawlynnong for nature and adventure.", img: "../assets/images/meghalaya.jpg" },
+  { title: "🏔️ Sikkim", description: "Sikkim offers beautiful mountain landscapes, monasteries, and trekking routes.\nExplore Gangtok, Yumthang Valley, and Gurudongmar Lake.", img: "../assets/images/sikkim.jpg" },
+  { title: "🌄 Arunachal Pradesh", description: "Known for pristine landscapes, rivers, and rich tribal culture.\nVisit Tawang, Ziro Valley, and enjoy adventure tourism.", img: "../assets/images/arunachalpradesh.jpg" },
+  { title: "🌐 Gujarat", description: "Gujarat is famous for its cultural heritage, wildlife, and the Rann of Kutch.\nExplore Gir National Park, Somnath Temple, and vibrant festivals.", img: "../assets/images/gujarat.jpg" },
+  { title: "🏖️ Karnataka", description: "Karnataka features beaches, heritage sites, and hill stations.\nVisit Bangalore, Coorg, Hampi, and Gokarna for a mix of culture, nature, and adventure.", img: "../assets/images/karnataka.jpg" },
+  { title: "🏖️ Tamil Nadu", description: "Tamil Nadu is rich in temples, classical culture, and beautiful coastlines.\nExplore Chennai, Mahabalipuram, Madurai, and hill stations like Ooty.", img: "../assets/images/tamilnadu.jpg" },
+  { title: "🏝️ Andaman and Nicobar Islands", description: "A tropical paradise with amazing beaches, scuba diving, and water sports.\nPerfect for leisure, adventure, and island hopping.", img: "../assets/images/aan.jpg" }
+];
+
+
+
+    const productGrid = document.getElementById("productGrid");
+    destinations.forEach(product => {
+      const card = document.createElement("div");
+      card.className = "product-card";
+      card.innerHTML = `
+        <img src="${product.img}" alt="${product.title}">
+        <h4>${product.title}</h4>
+        <p>${product.description}</p>
+      `;
+      productGrid.appendChild(card);
+    });
+  </script>
+  <div data-nh-footer></div>
+
+  <script src="../js/nh-layout.js" defer></script>
+</body>
+</html>

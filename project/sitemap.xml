@@ -2,18 +2,78 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
-    <loc>https://nilkanthholidays.in/</loc>
+    <loc>https://nilkanthholidays.in/pages/index.html</loc>
     <priority>1.0</priority>
   </url>
 
   <url>
-    <loc>https://nilkanthholidays.in/about.html</loc>
+    <loc>https://nilkanthholidays.in/pages/about.html</loc>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://nilkanthholidays.in/contact.html</loc>
+    <loc>https://nilkanthholidays.in/pages/contact.html</loc>
     <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://nilkanthholidays.in/pages/domestic.html</loc>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://nilkanthholidays.in/pages/Internatinol.html</loc>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://nilkanthholidays.in/pages/packages.html</loc>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://nilkanthholidays.in/pages/Goa.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://nilkanthholidays.in/pages/Kerala.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://nilkanthholidays.in/pages/Rajasthan.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://nilkanthholidays.in/pages/Meghalaya.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://nilkanthholidays.in/pages/Sikkim.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://nilkanthholidays.in/pages/Maldives.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://nilkanthholidays.in/pages/Singapore.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://nilkanthholidays.in/pages/Dubai.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://nilkanthholidays.in/pages/Bali.html</loc>
+    <priority>0.7</priority>
   </url>
 
 </urlset>

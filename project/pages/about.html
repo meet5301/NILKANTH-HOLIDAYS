@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Us - Nilkanth Holidays</title>
+  <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+
+  <section class="hero nh-hero-standard">
+    <div data-nh-header></div>
+
+    <div class="site-hero-stage">
+      <div id="slideshow">
+        <img src="../assets/images/dubai.jpg" class="slide active" alt="" />
+        <img src="../assets/images/sii.jpg" class="slide" alt="" />
+        <img src="../assets/images/nepal.jpg" class="slide" alt="" />
+        <img src="../assets/images/h1.jpg" class="slide" alt="" />
+        <img src="../assets/images/simla.jpg" class="slide" alt="" />
+        <img src="../assets/images/Kerala.jpg" class="slide" alt="" />
+      </div>
+    </div>
+
+    <div class="hero-text">
+      <h1>Choose Your Destination </h1>
+      <span id="changingText">Dubai</span>
+    </div>
+  </section>
+
+  <main class="nh-about-page">
+    <section class="about-section nh-about-intro">
+      <h2>Who We Are</h2>
+      <p>
+        Nilkanth Holidays is your trusted travel partner, dedicated to making journeys memorable.
+        We specialize in India & International tours, offering personalized experiences, comfort, and affordable packages.
+      </p>
+    </section>
+
+    <section class="nh-about-panel nh-about-mission">
+      <h2>Our mission</h2>
+      <p>
+        We plan clear, stress-free holidays for families, couples, and groups from Gujarat and across India.
+        From quick long weekends to long international breaks, our focus is simple: fair pricing, reliable coordination on the ground,
+        and itineraries that match how you actually like to travel—whether that is relaxed sightseeing, adventure, or spiritual journeys.
+      </p>
+      <p>
+        Based in Ahmedabad, we stay close to our guests: quick answers on WhatsApp, transparent inclusions and exclusions,
+        and support before, during, and after the trip whenever you need it.
+      </p>
+    </section>
+
+    <section class="nh-about-panel nh-about-offer">
+      <h2>What we help you with</h2>
+      <ul class="nh-about-list">
+        <li>Domestic packages: hills, beaches, deserts, wildlife, and pilgrimage circuits</li>
+        <li>International holidays: visas and documentation guidance, flight timing suggestions, and day-wise plans</li>
+        <li>Honeymoon and anniversary trips with private transfers and special stays where possible</li>
+        <li>Group departures and customised private tours with your own pace and budget</li>
+        <li>Hotel, transport, and sightseeing bundled so you spend less time coordinating and more time enjoying</li>
+      </ul>
+    </section>
+
+    <section class="nh-about-band">
+      <div class="nh-about-row">
+        <figure class="nh-about-media">
+          <img src="../assets/images/ab1.jpg" alt="" />
+        </figure>
+        <div class="nh-about-copy">
+          <h3>🌍 We Make Your Travel More Enjoyable</h3>
+          <p>
+            Nilkanth Holidays is a specialized service that caters to individuals seeking thrilling and immersive travel experiences...
+          </p>
+        </div>
+      </div>
+
+      <div class="nh-about-row nh-about-row--reverse">
+        <div class="nh-about-copy">
+          <h3>🛡️ Safe Traveling</h3>
+          <p>
+            Our commitment to your safety extends to every destination.
+            We collaborate with local communities to ensure that your presence leaves a positive impact.
+            Responsible travel is not just a buzzword for us.
+          </p>
+        </div>
+        <figure class="nh-about-media">
+          <img src="../assets/images/ab2.jpg" alt="" />
+        </figure>
+      </div>
+
+      <div class="nh-about-row">
+        <figure class="nh-about-media">
+          <img src="../assets/images/ab3.jpg" alt="" />
+        </figure>
+        <div class="nh-about-copy">
+          <h3>🌍 Experience The New Adventure</h3>
+          <p>
+            Welcome to the beating heart of adventure! At Nilkanth Holidays, we don’t just curate trips;
+            we craft experiences that etch themselves into the fabric of your memory.
+          </p>
+        </div>
+      </div>
+
+      <div class="nh-about-row nh-about-row--reverse">
+        <div class="nh-about-copy">
+          <h3>🛡️ Safe Traveling</h3>
+          <p>
+            Our commitment to your safety extends to every destination.
+            We collaborate with local communities to ensure that your presence leaves a positive impact.
+            Responsible travel is not just a buzzword for us.
+          </p>
+        </div>
+        <figure class="nh-about-media">
+          <img src="../assets/images/ab4.jpg" alt="" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="nh-about-cta">
+      <h2>Ready to plan your next trip?</h2>
+      <p>Browse packages, pick a destination, or message us with your dates—we will suggest the best-fit itinerary.</p>
+      <p class="nh-about-cta__links">
+        <a href="packages.html">View packages</a>
+        <a href="contact.html">Contact us</a>
+        <a href="https://wa.me/916353853297" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </p>
+    </section>
+  </main>
+
+  <div data-nh-footer></div>
+
+  <script>
+    const slides = document.querySelectorAll(".slide");
+    let currentSlide = 0;
+    setInterval(() => {
+      slides[currentSlide].classList.remove("active");
+      currentSlide = (currentSlide + 1) % slides.length;
+      slides[currentSlide].classList.add("active");
+    }, 5000);
+    const places = ["Dubai", "Singapore", "Nepal", "Bali", "Shimla", "Kerala"];
+    let i = 0;
+    setInterval(() => {
+      const el = document.getElementById("changingText");
+      if (el) el.textContent = places[i];
+      i = (i + 1) % places.length;
+    }, 5000);
+  </script>
+  <script src="../js/nh-layout.js" defer></script>
+</body>
+</html>

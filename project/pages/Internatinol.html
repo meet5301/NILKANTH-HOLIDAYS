@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Domestic & International Destinations - Nilkanth Holidays</title>
+  <link rel="stylesheet" href="../css/main.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+</head>
+<body>
+
+  <!-- Hero with Navbar -->
+  <section class="hero nh-hero-standard">
+    <div data-nh-header></div>
+
+    <!-- Slideshow -->
+    <div class="site-hero-stage">
+     <div id="slideshow">
+      <img src="../assets/images/dubai.jpg" class="slide active" />
+      <img src="../assets/images/sii.jpg" class="slide" />
+      <img src="../assets/images/nepal.jpg" class="slide" />
+      <img src="../assets/images/h1.jpg" class="slide" />
+      <img src="../assets/images/simla.jpg" class="slide" />
+      <img src="../assets/images/Kerala.jpg" class="slide" />
+
+    </div>
+    </div>
+
+    <!-- Hero Text -->
+     <div class="hero-text">
+      <h1>Choose Your Destination <span id="changingText">Dubai</span></h1>
+    </div>
+  </section>
+  
+
+  <!-- Product Grid -->
+  <section class="product-grid" id="productGrid"></section>
+
+  <script>
+    // Slideshow
+    const slides=document.querySelectorAll(".slide");
+    let currentSlide=0;
+    setInterval(()=> {
+      slides[currentSlide].classList.remove("active");
+      currentSlide=(currentSlide+1)%slides.length;
+      slides[currentSlide].classList.add("active");
+    },5000);
+
+    // Changing text
+   const places = ["Dubai","Singapore", "Nepal", "Bali", "Shimla", "Kerala"];
+    let i=0;
+    setInterval(()=> {
+      document.getElementById("changingText").textContent=places[i];
+      i=(i+1)%places.length;
+    },5000);
+
+    // ✅ 6 Destinations (Domestic + International)
+const destinations = [
+  {
+    title: "🏔️ Nepal",
+    description: "Nepal is renowned for its majestic Himalayas, trekking trails, and rich cultural heritage. Explore Kathmandu, Pokhara, and indulge in adventure sports like paragliding and mountain climbing.",
+    // Updated Image: Himalayan Mountains
+    img: "../assets/images/nepal.jpg"
+  },
+  {
+    title: "🏞️ Bhutan",
+    description: "Bhutan, the Land of the Thunder Dragon, is known for its monasteries, dzongs, and pristine landscapes. Experience the unique culture, festivals, and breathtaking mountains.",
+    // Updated Image: Tiger's Nest Monastery (Paro Taktsang)
+    img: "../assets/images/bhutan.jpg"
+  },
+  {
+    title: "🌆 Dubai, UAE",
+    description: "Dubai is known for luxury shopping, ultramodern architecture, and vibrant nightlife. Don’t miss Burj Khalifa, Desert Safari, and Marina Bay experiences.",
+    // Updated Image: Dubai Skyline with Burj Khalifa
+    img: "../assets/images/dubai.jpg"
+  },
+  {
+    title: "🌴 Vietnam",
+    description: "Vietnam offers stunning landscapes, rich history, and flavorful cuisine. Explore Ha Long Bay, Hanoi, Ho Chi Minh City, and the Mekong Delta.",
+    // Updated Image: Ha Long Bay (Limestone Karsts)
+    img: "../assets/images/vietnam.jpg"
+  },
+  {
+    title: "🏝️ Maldives",
+    description: "Tropical paradise with crystal-clear waters, luxury resorts, and vibrant marine life. Perfect for honeymooners, snorkeling, and relaxing on pristine beaches.",
+    // Updated Image: Maldives Overwater Bungalow
+    img: "../assets/images/maldives.jpg"
+  },
+  {
+    title: "🌊 Sri Lanka",
+    description: "Sri Lanka is famous for its golden beaches, tea plantations, and cultural heritage. Visit Colombo, Kandy, Galle, and enjoy wildlife safaris in national parks.",
+    // Updated Image: Famous Sri Lanka Train Ride through Tea Plantations
+    img: "../assets/images/srilanka.jpg"
+  },
+  {
+    title: "🏖️ Bali, Indonesia",
+    description: "Bali is known for its beaches, temples, rice terraces, and lively nightlife. Perfect tropical escape with surfing, cultural experiences, and scenic landscapes.",
+    // Updated Image: Bali Rice Terraces (Tegalalang)
+    img: "../assets/images/bali.jpg"
+  },
+  {
+    title: "🏙️ Singapore",
+    description: "Singapore is a modern city-state famous for Marina Bay Sands, Gardens by the Bay, and vibrant culinary experiences. Enjoy shopping, theme parks, and multicultural attractions.",
+    // Updated Image: Gardens by the Bay (Supertree Grove)
+    img: "../assets/images/Singapore.jpg"
+  }
+];
+
+    const productGrid = document.getElementById("productGrid");
+    destinations.forEach(product => {
+      const card = document.createElement("div");
+      card.className = "product-card";
+      card.innerHTML = `
+        <img src="${product.img}" alt="${product.title}">
+        <h4>${product.title}</h4>
+        <p>${product.description}</p>
+      `;
+      productGrid.appendChild(card);
+    });
+  </script>
+  <div data-nh-footer></div>
+
+  <script src="../js/nh-layout.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Best Tour Operator in Ahmedabad | Travel Agency in Gujarat | Nilkanth Holidays</title>
+  <link rel="stylesheet" href="../css/main.css" />
+
+  <meta name="description"
+    content="Nilkanth Holidays is the best tour operator in Ahmedabad offering customized tour packages, domestic and international holiday packages, honeymoon tours, group tours and budget travel services from Gujarat.">
+  <meta name="keywords"
+    content="Best Tour Operator in Ahmedabad, Travel Agency in Ahmedabad Gujarat, Top Travel Company in Ahmedabad, Customized Tour Packages from Ahmedabad, Domestic Tour Packages from Ahmedabad, International Tour Packages from Ahmedabad, Honeymoon Tour Planner in Ahmedabad, Family Holiday Packages from Ahmedabad, Group Tour Organizer in Gujarat, Budget Tour Packages in Ahmedabad">
+<link rel="shortcut icon" href="../assets/images/okk.png" type="image/png">
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TravelAgency",
+  "name": "Nilkanth Holidays",
+  "url": "https://nilkanthholidays.in",
+  "logo": "https://nilkanthholidays.in/assets/images/okk.png",
+  "image": "https://nilkanthholidays.in/assets/images/okk.png",
+  "telephone": "+916353853297",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Second Floor, Satva Complex, NR Sindhu Bhavan Rd",
+    "addressLocality": "Ahmedabad",
+    "addressRegion": "Gujarat",
+    "postalCode": "380059",
+    "addressCountry": "IN"
+  }
+}
+</script>
+
+</head>
+
+<body>
+
+  <!-- Hero + Navbar -->
+  <section class="hero nh-hero-standard">
+    <div data-nh-header></div>
+
+    <!-- Background Slideshow (3D stage) -->
+    <div class="hero-3d-stage">
+    <div id="slideshow">
+      <img src="../assets/images/dubai.jpg" class="slide active" />
+      <img src="../assets/images/sii.jpg" class="slide" />
+      <img src="../assets/images/nepal.jpg" class="slide" />
+      <img src="../assets/images/h1.jpg" class="slide" />
+      <img src="../assets/images/simla.jpg" class="slide" />
+      <img src="../assets/images/Kerala.jpg" class="slide" />
+
+    </div>
+    </div>
+
+    <!-- Hero Text -->
+    <div class="hero-text">
+      <h1>Choose Your Destination </h1>
+      <span id="changingText">Dubai</span>
+    </div>
+  </section>
+
+
+  <div class="carousel-container">
+    <div class="carousel-track" id="carouselTrack">
+      <!-- Repeat cards for smooth scrolling -->
+      <div class="card">
+        <img src="../assets/images/m.jpg" alt="Meghalaya">
+        <div class="card-title">Meghalaya</div>
+      </div>
+      <div class="card">
+        <img src="../assets/images/an.jpg" alt="Andaman Nicobar">
+        <div class="card-title">Andaman Nicobar</div>
+      </div>
+      <div class="card">
+        <img src="../assets/images/ld.jpg" alt="Leh Ladakh">
+        <div class="card-title">Leh Ladakh</div>
+      </div>
+      <div class="card">
+        <img src="../assets/images/sh.jpg" alt="Leh Ladakh">
+        <div class="card-title">Sri Lanka</div>
+      </div>
+      <div class="card">
+        <img src="../assets/images/hp.jpg" alt="Himachal Pradesh">
+        <div class="card-title">Himachal Pradesh</div>
+      </div>
+
+      <div class="card">
+        <img src="../assets/images/r.jpg" alt="Himachal Pradesh">
+        <div class="card-title"> Rajasthan</div>
+      </div>
+      <div class="card">
+        <img src="../assets/images/k.jpg" alt="Himachal Pradesh">
+        <div class="card-title">Kerala</div>
+      </div>
+      <div class="card">
+        <img src="../assets/images/g.jpg" alt="Himachal Pradesh">
+        <div class="card-title">Goa</div>
+      </div>
+
+      <!-- Duplicate for smooth scroll loop -->
+      <div class="card">
+        <img src="../assets/images/SriLanka.jpg" alt="Meghalaya">
+        <div class="card-title">SriLanka</div>
+      </div>
+      <div class="card">
+        <img src="../assets/images/ne.jpg" alt="Andaman Nicobar">
+        <div class="card-title">Nepal</div>
+      </div>
+      <div class="card">
+        <img src="../assets/images/kl.jpg" alt="Himachal Pradesh">
+        <div class="card-title">Kulla Manali</div>
+      </div>
+
+      <div class="card">
+        <img src="../assets/images/vt.jpg" alt="Himachal Pradesh">
+        <div class="card-title">Vietnam</div>
+      </div>
+      <div class="card">
+        <img src="../assets/images/eg.jpg" alt="Himachal Pradesh">
+        <div class="card-title">Egypt</div>
+      </div>
+      <div class="card">
+        <img src="../assets/images/bhu.jpg" alt="Himachal Pradesh">
+        <div class="card-title">Bhutan</div>
+      </div>
+      <div class="card">
+        <img src="../assets/images/mal.jpg" alt="Himachal Pradesh">
+        <div class="card-title">Maldives</div>
+      </div>
+      <div class="card">
+        <img src="../assets/images/tk.jpg" alt="Himachal Pradesh">
+        <div class="card-title">Turkey</div>
+      </div>
+    </div>
+  </div>
+
+  <section class="travel-body1">
+      <h2 class="travel-title1">Choose Our Suggestions<br>Best Travel Destination by Month</h2>
+
+      <div class="month-buttons1">
+        <button class="active1" onclick="showPlaces1('janmar', event)">Jan to Mar</button>
+        <button onclick="showPlaces1('aprjun', event)">Apr to June</button>
+        <button onclick="showPlaces1('julsep', event)">July to Sept</button>
+        <button onclick="showPlaces1('octdec', event)">Oct to Dec</button>
+      </div>
+
+      <div class="places-grid1" id="placesGrid1"></div>
+  </section>
+
+      <div class="flex items-center justify-center min-h-screen bg-gray-100">
+        <div class="bg-white shadow-lg rounded-2xl p-8 w-full max-w-6xl mx-auto">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+
+            <div class="flex flex-col justify-center">
+
+              <div id="statusMessage" class="hidden mb-4 text-center p-3 rounded-lg"></div>
+
+              <section class="flex items-center justify-center py-12 px-4 bg-gray-100">
+                <div class="bg-white shadow-lg rounded-2xl p-8 w-full max-w-3xl mx-auto">
+                  <h2 class="text-2xl font-bold text-center mb-6">📩 Contact Us</h2>
+
+                  <form id="contactForm" onsubmit="sendToWhatsApp(event)" class="space-y-4">
+                    <div>
+                      <label for="name" class="block text-sm font-medium text-gray-700">Your Name</label>
+                      <input type="text" id="name" name="name" required
+                        class="w-full px-3 py-2 mt-1 border rounded-lg shadow-sm focus:ring-2 focus:ring-orange-400">
+                    </div>
+
+                    <div>
+                      <label for="email" class="block text-sm font-medium text-gray-700">Your Email</label>
+                      <input type="email" id="email" name="email" required
+                        class="w-full px-3 py-2 mt-1 border rounded-lg shadow-sm focus:ring-2 focus:ring-orange-400">
+                    </div>
+
+                    <div>
+                      <label for="message" class="block text-sm font-medium text-gray-700">Message</label>
+                      <textarea id="message" name="message" rows="4" required
+                        class="w-full px-3 py-2 mt-1 border rounded-lg shadow-sm focus:ring-2 focus:ring-orange-400"></textarea>
+                    </div>
+
+                    <button type="submit"
+                      class="w-full bg-gradient-to-r from-orange-300 to-orange-400 text-stone-900 font-bold py-2 px-4 rounded-lg shadow-lg hover:from-orange-200 hover:to-orange-300 transition">
+                      Send on WhatsApp
+                    </button>
+                  </form>
+                </div>
+              </section>
+            </div>
+
+            <div class="flex flex-col justify-center">
+              <h2 class="text-2xl font-bold text-center mb-6">📍 Our Office</h2>
+              <div class="text-gray-700 text-center mb-4">
+                <p class="font-semibold">Nilkanth Holidays</p>
+                <p>Second Floor, Satva Complex, 204, NR Sindhu Bhavan Rd, Thaltej, Ahmedabad, Gujarat 380059</p>
+                <p>Gujarat, India</p>
+                <p>📞 +91 63538 53297</p>
+                <p>📞 +91 88666 53297</p>
+
+              </div>
+              <div class="overflow-hidden rounded-lg shadow-lg map-responsive">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3672.55123456789!2d72.5056085!3d23.0479272!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e8530064d2713%3A0x30ba0e8054dbf273!2sNilkanth%20Holidays!5e0!3m2!1sen!2sin!4v1690000000000!5m2!1sen!2sin"
+                  width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+  <script>
+    // Background slideshow
+    const slides = document.querySelectorAll(".slide");
+    let currentSlide = 0;
+    setInterval(() => {
+      slides[currentSlide].classList.remove("active");
+      currentSlide = (currentSlide + 1) % slides.length;
+      slides[currentSlide].classList.add("active");
+    }, 5000);
+
+    // Auto changing text
+    const places = ["Dubai", "Singapore", "Nepal", "Bali", "Shimla", "Kerala"];
+    let i = 0;
+    setInterval(() => {
+      document.getElementById("changingText").textContent = places[i];
+      i = (i + 1) % places.length;
+    }, 5000);
+
+
+
+    // ... your existing slideshow + text code
+
+    const data1 = {
+      janmar: [
+        { name: "Meghalaya", img: "../assets/images/megha.jpg" },
+        { name: "Bhutan", img: "../assets/images/bhu.jpg" },
+        { name: "Jaisalmer", img: "../assets/images/jais.jpg" },
+        { name: "Vietnam", img: "../assets/images/vit.jpg" },
+        { name: "Bali", img: "../assets/images/Bali.jpg" },
+        { name: "Kashmir", img: "../assets/images/kasss.jpg" },
+      ],
+      aprjun: [
+        { name: "Nepal", img: "../assets/images/nepall.jpg" },
+        { name: "Ooty", img: "../assets/images/ooty.jpg" },
+        { name: "Himachal", img: "../assets/images/simla.jpg" },
+        { name: "Bhutan", img: "../assets/images/bhutann.jpg" },
+        { name: "Ladakh, India", img: "../assets/images/ld.jpg" },
+        { name: "Maldives", img: "../assets/images/mal.jpg" },
+      ],
+      julsep: [
+        { name: "Leh Ladakh", img: "../assets/images/idit.jpg" },
+        { name: "Dubai", img: "../assets/images/dub.jpg" },
+        { name: "Kashmir", img: "../assets/images/kkasss.jpg" },
+        { name: "Kerala", img: "../assets/images/k.jpg" },
+        { name: "Coorg", img: "../assets/images/coorg.jpg" },
+        { name: "Goa", img: "../assets/images/g.jpg" }
+      ],
+      octdec: [
+        { name: "Varanasi", img: "../assets/images/Varasani.jpg" },
+        { name: "Udaipur", img: "../assets/images/udaipur.jpg" },
+        { name: "Rann of Kutch", img: "../assets/images/ran.jpg" },
+        { name: "Jaipur", img: "../assets/images/jaii.jpg" },
+        { name: "Goa", img: "../assets/images/goanight.jpg" },
+        { name: "Andaman Islands", img: "../assets/images/andd.jpg" }
+      ]
+    };
+
+    function showPlaces1(month, e) {
+      const grid = document.getElementById("placesGrid1");
+      grid.innerHTML = "";
+      data1[month].forEach(place => {
+        const card = document.createElement("div");
+        card.className = "card1";
+        card.innerHTML = `
+        <img src="${place.img}" alt="${place.name}">
+        <div class="card-title1">${place.name}</div>
+      `;
+        grid.appendChild(card);
+      });
+
+      // Active button update
+      if (e) {
+        document.querySelectorAll(".month-buttons1 button").forEach(btn => btn.classList.remove("active1"));
+        e.target.classList.add("active1");
+      }
+    }
+
+    // ✅ Load default (Jan–Mar) images on page load
+    window.addEventListener("DOMContentLoaded", () => {
+      showPlaces1("janmar");
+    });
+
+
+    // Default load
+    // Show status message if redirected with query string
+    const params = new URLSearchParams(window.location.search);
+    const status = params.get("status");
+    if (status) {
+      const msgDiv = document.getElementById("statusMessage");
+      msgDiv.classList.remove("hidden");
+      if (status === "success") {
+        msgDiv.textContent = "✅ Your message was sent successfully!";
+        msgDiv.classList.add("bg-orange-50", "text-orange-900");
+      } else if (status === "error") {
+        msgDiv.textContent = "❌ Sorry, your message could not be sent.";
+        msgDiv.classList.add("bg-red-100", "text-red-700");
+      }
+
+      // Clear form after redirect
+      document.getElementById("contactForm").reset();
+      // Remove query string from URL
+      window.history.replaceState({}, document.title, window.location.pathname);
+    }
+
+    function sendToWhatsApp(event) {
+      event.preventDefault();
+      var name = document.getElementById('name').value.trim();
+      var email = document.getElementById('email').value.trim();
+      var message = document.getElementById('message').value.trim();
+
+      var text = "Name: " + name + "%0aEmail: " + email + "%0aMessage: " + message;
+
+      // ✅ सही नंबर + नया tab
+      var whatsappURL = "https://wa.me/916353853297?text=" + text;
+      window.open(whatsappURL, '_blank');
+    }
+
+
+
+  </script>
+  <div data-nh-footer></div>
+
+  <script src="../js/nh-layout.js" defer></script>
+</body>
+
+</html>

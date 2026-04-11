@@ -1,0 +1,29 @@
+/* Nilkanth Holidays — light orange accents (no harsh dark orange) */
+:root {
+  --nh-bg-deep: #0a0a0a;
+  --nh-bg-card: rgba(255, 255, 255, 0.96);
+  /* Light orange family */
+  --nh-orange-light: #fdba74;
+  --nh-orange-mid: #fb923c;
+  --nh-orange-soft: #ffedd5;
+  --nh-orange: #fb923c;
+  --nh-orange-deep: #f59e56;
+  --nh-gold: #fcd34d;
+  --nh-accent: #fb923c;
+  /* Packages / bars / CTAs — soft orange gradient range */
+  --nh-pkg: #fb923c;
+  --nh-pkg-deep: #fdba74;
+  --nh-pkg-soft: rgba(255, 237, 213, 0.55);
+  --nh-text: #1c1917;
+  --nh-text-soft: #57534e;
+  --nh-white: #ffffff;
+  --nh-sand: #fafaf9;
+  --nh-ink: #1c1917;
+  --nh-glass: rgba(255, 255, 255, 0.92);
+  --nh-glass-border: rgba(251, 146, 60, 0.25);
+  --nh-shadow-3d: 0 18px 48px rgba(0, 0, 0, 0.2);
+  --nh-radius-lg: 16px;
+  --nh-radius-pill: 999px;
+  --nh-font: "Inter", "Segoe UI", system-ui, sans-serif;
+  --nh-display: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+}

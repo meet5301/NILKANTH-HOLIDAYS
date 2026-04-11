@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin | Add Destination</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="../css/admin-panel.css" />
+</head>
+<body>
+  <div class="navbar">Admin Panel - Add Destination</div>
+
+  <div class="main-content">
+    <!-- Form -->
+    <div class="form-container">
+      <h2>Add Destination</h2>
+      <form id="shoeForm">
+        <label for="name">Title</label>
+        <input type="text" id="name" required placeholder="Enter title">
+
+        <label for="desc">Detail</label>
+        <textarea id="desc" rows="6" required placeholder="Enter full detail (use Enter for new line)"></textarea>
+<label for="imageUrl">Image URL (from Cloudinary)</label>
+<input type="text" id="imageUrl" placeholder="Paste image link here" required>
+
+
+        <button type="submit">Add</button>
+      </form>
+    </div>
+
+    <!-- Preview -->
+    <div class="preview-container" id="shoePreview"></div>
+  </div>
+
+  <script>
+    const previewContainer=document.getElementById("shoePreview");
+
+    function renderShoes(){
+      const shoes=JSON.parse(localStorage.getItem("menShoes"))||[];
+      previewContainer.innerHTML="";
+      shoes.forEach((shoe,index)=>{
+        const card=document.createElement("div");
+        card.className="shoe-card";
+        card.innerHTML=`
+          <img src="${shoe.img}" alt="${shoe.title}">
+          <h4>${shoe.title}</h4>
+          <p>${shoe.description||""}</p>
+          <button class="remove-btn" onclick="removeShoe(${index})">Remove</button>
+        `;
+        previewContainer.appendChild(card);
+      });
+    }
+
+    function removeShoe(index){
+      const shoes=JSON.parse(localStorage.getItem("menShoes"))||[];
+      shoes.splice(index,1);
+      localStorage.setItem("menShoes",JSON.stringify(shoes));
+      renderShoes();
+    }
+
+    document.getElementById("shoeForm").addEventListener("submit", function(e){
+  e.preventDefault();
+
+  const name = document.getElementById("name").value;
+  const desc = document.getElementById("desc").value;
+  const url = document.getElementById("imageUrl").value; // ✅ Cloudinary URL
+
+  const newShoe = { title: name, description: desc, img: url };
+
+  const shoes = JSON.parse(localStorage.getItem("menShoes")) || [];
+  shoes.push(newShoe);
+  localStorage.setItem("menShoes", JSON.stringify(shoes));
+
+  alert("Added successfully!");
+  document.getElementById("shoeForm").reset();
+  renderShoes();
+});
+
+
+    renderShoes();
+  </script>
+</body>
+</html>

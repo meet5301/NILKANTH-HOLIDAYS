@@ -1,0 +1,10 @@
+/**
+ * Nilkanth Holidays — single entry stylesheet
+ */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap");
+@import url("nh-tokens.css");
+@import url("nh-core.css");
+@import url("nh-header-hero.css");
+@import url("nh-sections.css");
+@import url("nh-packages-itinerary.css");
+@import url("nh-footer.css");

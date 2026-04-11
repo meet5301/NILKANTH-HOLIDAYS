@@ -1,0 +1,415 @@
+/* Nilkanth Holidays — package detail / itinerary pages */
+
+:root {
+  --nh-orange: #ff8800;
+  --nh-accent: #ffd900;
+  --nh-surface: #ffffff;
+  --nh-muted: #f7f7f7;
+  --nh-border: #e8e8e8;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(180deg, #fafafa 0%, #fff 32%);
+  line-height: 1.6;
+}
+
+/* Navbar */
+header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: transparent;
+}
+
+.navbar {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #fff;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  font-size: 18px;
+  position: relative;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: var(--nh-orange);
+}
+
+nav ul li a::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background: var(--nh-orange);
+  transition: 0.3s;
+}
+
+nav ul li a:hover::after {
+  width: 100%;
+}
+
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.menu-toggle span {
+  width: 25px;
+  height: 3px;
+  background: #fff;
+  border-radius: 2px;
+}
+
+@media (max-width: 768px) {
+  nav {
+    display: none;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    position: absolute;
+    top: 60px;
+    left: 0;
+    padding: 15px 0;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  nav.active {
+    display: flex;
+    justify-content: center;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+  perspective: 1100px;
+}
+
+.itinerary-hero-stage {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  animation: itinHeroEase 20s ease-in-out infinite;
+}
+
+@keyframes itinHeroEase {
+  0%,
+  100% {
+    transform: rotateY(0deg) rotateX(0deg);
+  }
+  50% {
+    transform: rotateY(1deg) rotateX(0.6deg);
+  }
+}
+
+#slideshow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  transform: translateZ(-70px) scale(1.06);
+  transform-style: preserve-3d;
+}
+
+.slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 1.5s;
+}
+
+.slide.active {
+  opacity: 1;
+}
+
+.hero-text {
+  color: #fff;
+  text-shadow: 3px 3px 15px rgba(0, 0, 0, 0.8);
+  padding: 0 15px;
+  position: relative;
+  z-index: 2;
+  transform: translateZ(32px);
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  font-weight: 900;
+}
+
+.hero-text span {
+  color: var(--nh-accent);
+}
+
+@media (max-width: 768px) {
+  .hero-text h1 {
+    font-size: 1.8rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .itinerary-hero-stage {
+    animation: none;
+  }
+
+  #slideshow {
+    transform: none;
+  }
+}
+
+/* Facilities row — targets common inline wrapper */
+.itinerary-facilities {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0 auto;
+  padding: 28px 16px;
+  background: var(--nh-surface);
+  border-bottom: 1px solid var(--nh-border);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.04);
+}
+
+.itinerary-facilities h2 {
+  font-size: 26px;
+  margin-bottom: 18px;
+  font-weight: 800;
+}
+
+.itinerary-facilities__row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  font-size: 22px;
+}
+
+.itinerary-facilities__row > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: var(--nh-muted);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  transform-style: preserve-3d;
+  transition: transform 0.3s ease;
+}
+
+.itinerary-facilities__row > div:hover {
+  transform: perspective(600px) translateZ(8px);
+}
+
+/* Itinerary heading (pages use h2 with inline styles — class optional) */
+.itinerary-page-title {
+  text-align: center;
+  margin: 30px 16px 10px;
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #1a1a1a;
+}
+
+/* Filter chips */
+.filter-buttons {
+  text-align: center;
+  margin: 24px 20px 32px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.filter-buttons button {
+  margin: 0;
+  padding: 12px 22px;
+  font-size: 15px;
+  cursor: pointer;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--nh-orange), #e07000);
+  color: #fff;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: 0 6px 18px rgba(255, 136, 0, 0.35);
+}
+
+.filter-buttons button:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 10px 26px rgba(255, 136, 0, 0.45);
+}
+
+.filter-buttons button:active {
+  transform: translateY(0);
+}
+
+/* Itinerary stack */
+.itinerary {
+  max-width: 920px;
+  margin: 0 auto 24px;
+  padding: 0 16px;
+}
+
+/* Accordion cards — 3D lift */
+.accordion {
+  background: var(--nh-surface);
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  margin: 14px auto;
+  max-width: 900px;
+  border: 1px solid var(--nh-border);
+  transform-style: preserve-3d;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.accordion:hover {
+  transform: perspective(900px) translateZ(6px);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.12);
+}
+
+.accordion-header {
+  padding: 16px 22px;
+  cursor: pointer;
+  background: linear-gradient(180deg, #fafafa, var(--nh-muted));
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 16px;
+  gap: 12px;
+  user-select: none;
+}
+
+.accordion-header:hover {
+  background: linear-gradient(180deg, #fff5e8, #ffe6cc);
+}
+
+.accordion-header span {
+  color: var(--nh-orange);
+  font-size: 20px;
+  font-weight: 900;
+  min-width: 1.5rem;
+  text-align: center;
+}
+
+.accordion-content {
+  display: none;
+  padding: 18px 22px 22px;
+  border-top: 1px solid var(--nh-border);
+  background: var(--nh-surface);
+  font-size: 15px;
+  line-height: 1.65;
+  color: #333;
+}
+
+/* Info boxes */
+.info-box {
+  background: linear-gradient(180deg, #f0f0f0, #e8e8e8);
+  padding: 20px 22px;
+  margin: 24px auto;
+  border-radius: 14px;
+  max-width: 900px;
+  border: 1px solid #ddd;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+.info-box h3 {
+  margin-bottom: 12px;
+  color: #222;
+  font-size: 1.15rem;
+}
+
+.info-box ul {
+  list-style: none;
+}
+
+.info-box ul li {
+  margin: 8px 0;
+  font-size: 15px;
+  padding-left: 4px;
+}
+
+.included li span {
+  color: green;
+  font-weight: bold;
+}
+
+.excluded li span {
+  color: red;
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  background: #000;
+  color: #fff;
+  padding: 30px 20px;
+  margin-top: 40px;
+  text-align: center;
+}
+
+footer a {
+  color: var(--nh-orange);
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .accordion:hover,
+  .filter-buttons button:hover,
+  .itinerary-facilities__row > div:hover {
+    transform: none;
+  }
+}
